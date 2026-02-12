@@ -24,4 +24,8 @@ class ProductBuilder
     {
         $this->product["shippingMethods"] = $data;
     }
+    public function get(): array
+    {
+        return $this->product;
+    }
 }

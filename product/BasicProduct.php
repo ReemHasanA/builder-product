@@ -16,5 +16,9 @@ class BasicProduct
         $this->productBuilder->details($details);
         return $this;
     }
+    public function build()
+    {
+        return $this->productBuilder->get();
+    }
 
 }
